@@ -10,6 +10,7 @@
 - Vorgehensmodelle
 - Agile Softwareentwicklung
 - Requirements Engineering
+- Zusammenfassung
 
 ### Signale und Systeme
 
